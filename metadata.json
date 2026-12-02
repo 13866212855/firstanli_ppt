@@ -1,0 +1,6 @@
+{
+  "name": "用数据说话 · 教学创新案例PPT课件工作台",
+  "description": "面向教育部课程教材研究所“新课程背景下教学创新案例征集（第一批）”活动（专题三），基于刘家阳老师《监测绿植土壤湿度——物联网数据呈现（用数据说话）》单元规划与课时教学设计打造的16:9高精度课件编排、双轴交互仿真与一键原生PPTX导出应用。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
